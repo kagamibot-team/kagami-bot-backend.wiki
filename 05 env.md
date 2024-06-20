@@ -42,3 +42,21 @@ CUSTOM_REPLIES = '{
 ### PREDRAW_IMAGES
 
 是否在服务器开启的时候先把所有小哥的图片模板画好，默认为 `False`，当然你填 0 和 1 也行。
+
+### SQLALCHEMY_DATABASE_URL
+
+设置 SQLAlchemy 库所使用的数据库地址，如果你需要将小镜 bot 用在其他数据库上，你可以配置此项目。
+
+### ENABLE_WHITE_LIST
+
+填写 `True` 或 `False`，如果你需要应用白名单（在测试中之类的），你可以启用这一项。
+
+### WHITE_LIST_GROUP
+
+设置白名单应用的群聊，是一个 int 列表。例如：
+
+```
+WHITE_LIST_GROUP=[123123123, 321321321]
+```
+
+在 `ENABLE_WHITE_LIST` 为 `True` 的时候，会启用白名单，只能够回应在一些群聊里的指令。
